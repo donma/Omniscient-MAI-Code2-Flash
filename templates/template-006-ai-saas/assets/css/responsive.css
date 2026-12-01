@@ -1,0 +1,2 @@
+/* RWD overrides are part of style.css; this file reserves explicit device hooks. */
+@media (min-width:561px) and (max-width:900px){.ai-bento{grid-template-columns:1fr 1fr}.module-grid{grid-template-columns:1fr 1fr}.process-line-ai{grid-template-columns:1fr 1fr}}

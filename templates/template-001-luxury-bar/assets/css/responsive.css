@@ -1,0 +1,3 @@
+/* RWD is maintained in style.css and this file keeps template-specific tablet overrides. */
+@media (min-width:561px) and (max-width:900px){.hero-copy{max-width:680px}.cocktail-ledger{grid-template-columns:1fr 1fr}.reviews-rail{grid-template-columns:1fr 1fr}.process-night{grid-template-columns:1fr 1fr}}
+@media (min-width:901px){.menu-toggle{display:none}}

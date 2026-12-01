@@ -1,0 +1,16 @@
+{
+  "id":"template-024",
+  "name":"Community Festival",
+  "industryCategory":"活動組織",
+  "industry":["社區節慶","市集活動","在地品牌"],
+  "colors":["淺色底","明亮高彩","黃粉藍綠"],
+  "backgroundMode":"light",
+  "features":["節慶地圖","活動時程","攤位導覽","社區名單","報名 CTA","FAQ","表單假送出","強 SEO","Event Schema","圖片豐富"],
+  "layout":["Event / Campaign 活動型","社區節慶地圖","攤位與社區名單"],
+  "pages":12,
+  "hasZip":false,
+  "hasPrompt":true,
+  "hasPreview":true,
+  "imageRich":true,
+  "status":"candidate"
+}

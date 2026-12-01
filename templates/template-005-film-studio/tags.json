@@ -1,0 +1,16 @@
+{
+  "id": "template-005",
+  "name": "Film Studio",
+  "industryCategory": "創意設計",
+  "industry": ["影像製作", "廣告影片", "紀錄片工作室"],
+  "colors": ["深色底", "黑色電影感", "紅色片名色"],
+  "backgroundMode": "dark",
+  "features": ["電影片段 Hero", "作品 Masonry", "製作名單", "製作紀律", "專案簡報表單", "FAQ", "表單假送出", "強 SEO", "Organization Schema", "LocalBusiness Schema", "圖片豐富"],
+  "layout": ["Masonry / Portfolio 作品牆", "電影片名 Reel Hero", "製作名單頁尾"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

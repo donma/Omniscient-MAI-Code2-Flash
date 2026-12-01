@@ -1,0 +1,16 @@
+{
+  "id":"template-023",
+  "name":"Coworking Space",
+  "industryCategory":"空間生活",
+  "industry":["共同工作空間","會議室","共享辦公室"],
+  "colors":["淺色底","白灰色","薄荷藍"],
+  "backgroundMode":"light",
+  "features":["會議室展示","Bento 方案模組","會員方案","空間預約","社群活動","FAQ","表單假送出","強 SEO","LocalBusiness Schema","圖片豐富"],
+  "layout":["Bento Grid 現代資訊版","共享工作模組","會員方案導覽"],
+  "pages":12,
+  "hasZip":false,
+  "hasPrompt":true,
+  "hasPreview":true,
+  "imageRich":true,
+  "status":"candidate"
+}

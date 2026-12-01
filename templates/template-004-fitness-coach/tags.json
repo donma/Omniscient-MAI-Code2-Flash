@@ -1,0 +1,16 @@
+{
+  "id": "template-004",
+  "name": "Fitness Coach",
+  "industryCategory": "美容健康",
+  "industry": ["私人教練", "力量訓練", "體能工作室"],
+  "colors": ["深色底", "螢光萊姆", "橘色警示"],
+  "backgroundMode": "dark",
+  "features": ["動態力量 Hero", "教練權威", "進度證明", "訓練軌道", "學員成果", "體能評估預約", "FAQ", "表單假送出", "HealthClub LocalBusiness Schema", "圖片豐富"],
+  "layout": ["Split Trust 專業信任型", "動態教練雙欄", "訓練軌道分欄"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

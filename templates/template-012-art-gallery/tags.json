@@ -1,0 +1,16 @@
+{
+  "id": "template-012",
+  "name": "Art Gallery",
+  "industryCategory": "活動組織",
+  "industry": ["藝術藝廊", "當代藝術", "展覽策展"],
+  "colors": ["深色底", "深灰色", "霧綠色", "暖灰色"],
+  "backgroundMode": "dark",
+  "features": ["固定左側導覽", "展覽房間", "策展文章", "參觀流程", "參觀預約", "展覽篩選", "FAQ", "表單假送出", "Museum Schema", "圖片豐富"],
+  "layout": ["Left Rail Navigation 左側導覽型", "展覽房間", "策展文章"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

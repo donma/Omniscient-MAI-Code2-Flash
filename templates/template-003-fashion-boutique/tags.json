@@ -1,0 +1,16 @@
+{
+  "id": "template-003",
+  "name": "Fashion Boutique",
+  "industryCategory": "零售商品",
+  "industry": ["精品服飾", "時尚選物", "私人選品"],
+  "colors": ["深色底", "黑白灰", "駝色細節"],
+  "backgroundMode": "dark",
+  "features": ["不對稱 Lookbook", "系列索引", "商品輪廓", "私人選品預約", "客戶回饋", "FAQ", "表單假送出", "強 SEO", "ClothingStore LocalBusiness Schema", "圖片豐富"],
+  "layout": ["Lookbook Gallery 型", "編輯式封面 Hero", "不對稱作品牆"],
+  "pages": 12,
+  "hasZip": false,
+  "hasPrompt": true,
+  "hasPreview": true,
+  "imageRich": true,
+  "status": "candidate"
+}

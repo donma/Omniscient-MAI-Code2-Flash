@@ -1,0 +1,2 @@
+/* Tablet and phone overrides are defined in style.css. */
+@media (min-width:561px) and (max-width:900px){.beauty-treatments{grid-template-columns:1fr 1fr}.beauty-reviews{grid-template-columns:1fr 1fr}.beauty-process{grid-template-columns:1fr 1fr}}

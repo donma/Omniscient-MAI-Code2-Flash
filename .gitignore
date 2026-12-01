@@ -1,0 +1,14 @@
+# 不簽入施工規格與臨時腳本
+全職設計視角_24_套輕量化ai施工文件.md
+*.py
+__pycache__/
+
+# 不簽入暫存截圖與臨時圖檔
+*.png
+*.trace
+*.cpuprofile
+
+# 作業系統與編輯器
+.DS_Store
+Thumbs.db
+.vscode/

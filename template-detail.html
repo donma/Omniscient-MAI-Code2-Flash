@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>樣板詳情｜全職設計視角</title>
+  <meta name="description" content="查看完整網站樣板的版型、頁面清單、適用產業與 SEO 結構。">
+  <link rel="canonical" href="https://example.com/template-detail.html">
+  <meta property="og:title" content="樣板詳情｜全職設計視角"><meta property="og:description" content="完整 12 頁靜態網站樣板詳情。"><meta property="og:image" content="assets/img/gallery-og.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;600;700&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/gallery.css">
+</head>
+<body>
+  <header class="gallery-header">
+    <a class="brand" href="index.html"><span class="brand-mark">視</span><span class="brand-copy"><strong>全職設計視角</strong><small>FULL-SITE TEMPLATE ARCHIVE</small></span></a>
+    <nav class="gallery-nav"><a href="index.html">首頁</a><a class="active" href="index.html#templates">瀏覽樣板</a><a href="index.html#industries">產業分類</a><a href="index.html#layouts">功能分類</a><a href="index.html#colors">配色分類</a><a href="index.html#guide">使用說明</a><a href="index.html#about">關於我們</a></nav>
+    <button class="menu-toggle" type="button" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
+  </header>
+  <main class="template-detail-layout">
+    <div class="detail-breadcrumb"><a href="index.html">首頁</a>　/　樣板詳情　/　<span id="detailId">—</span></div>
+    <section class="detail-hero">
+      <div class="detail-preview"><img id="detailImage" src="assets/img/previews/template-001.jpg" alt="樣板首頁縮圖" loading="eager" decoding="async" fetchpriority="high"></div>
+      <div class="detail-info">
+        <p class="result-kicker" id="detailCategory">產業分類</p><h1 id="detailName">Loading</h1><p class="detail-desc" id="detailDescription"></p>
+        <dl class="detail-facts">
+          <div><dt>版型類型</dt><dd id="detailLayout">—</dd></div><div><dt>配色分類</dt><dd id="detailColor">—</dd></div><div><dt>背景模式</dt><dd id="detailMode">—</dd></div><div><dt>頁面數量</dt><dd id="detailPages">12 頁</dd></div>
+        </dl>
+        <div class="detail-actions"><a id="detailPreview" class="primary" href="#" target="_blank" rel="noopener">預覽網站</a><a id="detailPrompt" href="#" target="_blank" rel="noopener">查看 Prompt</a><button type="button" disabled>ZIP 待打包</button></div>
+      </div>
+    </section>
+    <section class="detail-sections">
+      <article class="detail-section"><h2>12 頁頁面清單</h2><ul id="detailPageList"></ul></article>
+      <article class="detail-section"><h2>功能 Tags</h2><ul id="detailTags"></ul></article>
+      <article class="detail-section"><h2>適用產業與 SEO 結構</h2><ul><li id="detailIndustry">適用產業</li><li>繁體中文完整選單</li><li>title / description</li><li>Open Graph 標記</li><li>語意化 HTML5</li><li>結構化資料 placeholder</li></ul></article>
+      <article class="detail-section"><h2>圖片來源注意事項</h2><p id="detailPolicy" style="font-size:12px;line-height:1.9;color:#62675f">圖片僅作為設計示意，正式交付前請替換為客戶自有或已授權圖片。</p></article>
+    </section>
+  </main>
+  <footer class="gallery-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">視</span><span class="brand-copy"><strong>全職設計視角</strong><small>FULL-SITE TEMPLATE ARCHIVE</small></span></a><p>此詳情頁為靜態展示介面，可透過 query string 切換樣板。</p><a class="back-top" href="#top">回到頂部 ↑</a></footer>
+  <script src="assets/js/data.js"></script>
+  <script>
+    function getTemplateTags(t){if(Array.isArray(t.tags))return t.tags;if(t.tags&&typeof t.tags==='object')return Object.values(t.tags).flat().filter(Boolean);return[]}
+    const params=new URLSearchParams(location.search),id=params.get('id')||'template-001';
+    const data=typeof TEMPLATES_DATA!=='undefined'?TEMPLATES_DATA:[];
+    const t=data.find(x=>x.id===id)||data[0];
+    if(t){document.title=`${t.name} 樣板詳情｜全職設計視角`;document.querySelector('#detailId').textContent=t.id;document.querySelector('#detailImage').src=t.previewImage;document.querySelector('#detailImage').alt=`${t.name} 樣板首頁縮圖`;document.querySelector('#detailCategory').textContent=t.industryCategory;document.querySelector('#detailName').textContent=t.name;document.querySelector('#detailDescription').textContent=t.description||'';document.querySelector('#detailLayout').textContent=t.layoutType||'獨立版型';document.querySelector('#detailColor').textContent=t.colorTheme||'獨立色系';document.querySelector('#detailMode').textContent=t.backgroundMode==='dark'?'深色底':'淺色底';document.querySelector('#detailPages').textContent=`${t.pageCount||12} 頁`;document.querySelector('#detailPreview').href=t.demoUrl||'#';document.querySelector('#detailPrompt').href=t.promptUrl||'#';document.querySelector('#detailIndustry').textContent=`適用產業：${t.industry||t.industryCategory}`;const pages=['index.html','about.html','services.html','service-detail.html','portfolio.html','reviews.html','faq.html','booking.html','process.html','blog.html','blog-detail.html','contact.html'];document.querySelector('#detailPageList').innerHTML=pages.map(p=>`<li>${p}</li>`).join('');document.querySelector('#detailTags').innerHTML=getTemplateTags(t).map(tag=>`<li>${tag}</li>`).join('');}
+    const menuToggle=document.querySelector('.menu-toggle'),nav=document.querySelector('.gallery-nav');if(menuToggle){menuToggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));});}
+  </script>
+</body>
+</html>
