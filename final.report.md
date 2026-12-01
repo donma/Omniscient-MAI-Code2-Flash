@@ -41,13 +41,13 @@
 - `assets/img/preview.jpg`
 
 ## 預覽與縮圖
-每套已產生：
-- 模板內 `assets/img/preview.jpg`
-- 主展示站 `assets/img/previews/template-014.jpg` 至 `template-018.jpg`
+24 套每套均已產生實際 Microsoft Edge 首頁截圖：
+- 模板內 `templates/template-xxx-slug/assets/img/preview.jpg`
+- 主展示站 `assets/img/previews/template-xxx.jpg`
 
-Edge 截圖尺寸：**1440 × 2200**。截圖前等待至少 1000ms。
+Edge 截圖尺寸：**1440 × 2200**；截圖前使用至少 1000ms 顯示穩定時間及外部資源載入時間。預覽為真實首頁畫面，不是只有版面佔位圖或文字海報。
 
-主展示站卡片縮圖使用直接 `<img>` 顯示，不需要 hover。
+主展示站卡片縮圖使用直接 `<img>` 顯示，不需要 hover；主展示站與詳情頁縮圖都可直接載入。
 
 ## 功能與內容核對
 - 全部選單使用繁體中文。
